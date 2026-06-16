@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Abdul Rasheed - Software Developer and AI & Machine Learning Enthusiast portfolio." />
+  <meta name="theme-color" content="#07111f" />
+  <title>Abdul Rasheed | AI Developer Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%237cdbff'/%3E%3Cstop offset='100%25' stop-color='%2329f0b4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='%2307111f'/%3E%3Cpath d='M18 44L28 20h8l10 24h-7l-2-5H27l-2 5h-7zm11-10h8l-4-10-4 10z' fill='url(%23g)'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="header">
+    <nav class="navbar container">
+      <a class="brand" href="#home" aria-label="Abdul Rasheed home">
+        <span class="brand-mark">AR</span>
+        <span class="brand-text">Abdul Rasheed</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-panel">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Toggle theme" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">&#9790;</span>
+          <span class="theme-label">Dark</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Software Developer | AI & Machine Learning Enthusiast</p>
+          <h1>Abdul Rasheed</h1>
+          <p class="hero-description">
+            Building AI-powered applications using Python, FastAPI, Computer Vision, NLP, and Modern Web Technologies.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="AbdulRasheed_resume.pdf" download>Download Resume</a>
+            <a class="btn btn-secondary" href="https://github.com/abdras27" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/abdul-rasheed-768281281/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a class="btn btn-ghost" href="#projects">View Projects</a>
+          </div>
+
+          <div class="hero-badges" aria-label="Highlights">
+            <span>Backend Development</span>
+            <span>AI Systems</span>
+            <span>Machine Learning</span>
+            <span>Production Focus</span>
+          </div>
+        </div>
+
+        <aside class="hero-card glass reveal">
+          <div class="hero-card-top">
+            <span class="status-dot"></span>
+            <span>Available for opportunities</span>
+          </div>
+          <div class="hero-card-content">
+            <div class="metric">
+              <strong>4+</strong>
+              <span>Featured AI projects</span>
+            </div>
+            <div class="metric">
+              <strong>Full Stack</strong>
+              <span>FastAPI, databases, and modern interfaces</span>
+            </div>
+            <div class="metric">
+              <strong>AI Focus</strong>
+              <span>NLP, computer vision, RAG, and analytics</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">About</p>
+          <h2>Building practical AI products with clean engineering.</h2>
+        </div>
+        <div class="glass section-card reveal">
+          <p>
+            Information Technology graduate with hands-on experience in Artificial Intelligence, NLP, Computer Vision, and Backend Development.
+          </p>
+          <p>
+            Built AI-powered systems including ClassPulse, ATS Resume Analyzer, AI Mock Interview Platform, and RAG-based chatbots using Python, FastAPI, Supabase, Firebase, and modern machine learning frameworks.
+          </p>
+          <p>
+            Currently seeking Software Developer, Backend Developer, and AI-focused opportunities.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Skills</p>
+          <h2>Tools and technologies I use to ship reliable systems.</h2>
+        </div>
+        <div id="skillsGrid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Projects</p>
+          <h2>Selected work with AI, automation, and backend depth.</h2>
+        </div>
+        <div id="projectsGrid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Education</p>
+          <h2>Academic foundation.</h2>
+        </div>
+        <div class="glass education-card reveal">
+          <div>
+            <h3>Mahatma Gandhi Institute of Technology</h3>
+            <p>B.Tech Information Technology</p>
+          </div>
+          <div class="education-meta">
+            <span>CGPA: 8.2/10</span>
+            <span>2022 - 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Contact</p>
+          <h2>Let's connect and build something useful.</h2>
+        </div>
+        <div class="contact-grid">
+          <a class="glass contact-card reveal" href="mailto:abdrasheed6288@gmail.com">
+            <span>Email</span>
+            <strong>abdrasheed6288@gmail.com</strong>
+          </a>
+          <a class="glass contact-card reveal" href="https://github.com/abdras27" target="_blank" rel="noreferrer">
+            <span>GitHub</span>
+            <strong>github.com/abdras27</strong>
+          </a>
+          <a class="glass contact-card reveal" href="https://www.linkedin.com/in/abdul-rasheed-768281281/" target="_blank" rel="noreferrer">
+            <span>LinkedIn</span>
+            <strong>linkedin.com/in/abdul-rasheed-768281281</strong>
+          </a>
+        </div>
+        <div class="glass contact-cta reveal">
+          <p>Open to internships and full-time roles in backend development, AI engineering, and software development.</p>
+          <a class="btn btn-primary" href="mailto:abdrasheed6288@gmail.com">Start a conversation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>(c) Abdul Rasheed. All Rights Reserved.</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+
+  <template id="skillTemplate">
+    <article class="glass skill-card reveal">
+      <h3></h3>
+      <div class="skill-tags"></div>
+    </article>
+  </template>
+
+  <template id="projectTemplate">
+    <article class="glass project-card reveal">
+      <div class="project-card-head">
+        <span class="project-index"></span>
+        <span class="project-pill">Featured</span>
+      </div>
+      <h3></h3>
+      <p></p>
+      <a class="btn btn-secondary project-link" href="#" target="_blank" rel="noreferrer">GitHub</a>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
